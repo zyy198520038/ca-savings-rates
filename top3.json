@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-08 04:12 UTC",
+  "updated_at": "2026-12-15 12:05 UTC",
   "top3": [
+    {
+      "bank_product": "RBC High-Interest eSavings Account",
+      "rate": 5.1,
+      "rate_display": "5.10% for the first 3 months",
+      "condition": "限时首3个月（是否需新开户或新资金请以官网为准）",
+      "source": "RateHub",
+      "source_url": "https://www.ratehub.ca/savings-accounts/accounts/high-interest",
+      "link": "https://www.rbcroyalbank.com/bank-accounts/savings-accounts/high-interest-savings-account.html"
+    },
     {
       "bank_product": "CIBC eAdvantage Savings Account",
       "rate": 5.0,
@@ -18,18 +27,29 @@
       "source": "RateHub",
       "source_url": "https://www.ratehub.ca/savings-accounts/accounts/high-interest",
       "link": "https://www.ratehub.ca/savings-accounts/accounts/high-interest"
-    },
-    {
-      "bank_product": "Simplii Financial High-Interest Savings Account",
-      "rate": 5.0,
-      "rate_display": "5.00% for the first 5 months",
-      "condition": "限时首5个月（是否需新开户或新资金请以官网为准）",
-      "source": "RateHub",
-      "source_url": "https://www.ratehub.ca/savings-accounts/accounts/high-interest",
-      "link": "https://www.simplii.com/en/bank-accounts/high-interest-savings.html"
     }
   ],
   "gic_top": [
+    {
+      "bank_product": "Saven Financial GICs",
+      "rate": 4.1,
+      "term_label": "1年",
+      "term_years": 1,
+      "min_investment": "$1,000",
+      "source": "RateHub GIC",
+      "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
+      "link": "https://www.ratehub.ca/gics/best-gic-rates"
+    },
+    {
+      "bank_product": "Achieva Financial GICs",
+      "rate": 4.05,
+      "term_label": "1年",
+      "term_years": 1,
+      "min_investment": "$1,000",
+      "source": "RateHub GIC",
+      "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
+      "link": "https://www.ratehub.ca/gics/best-gic-rates"
+    },
     {
       "bank_product": "Hubert Financial GICs",
       "rate": 4.05,
@@ -41,21 +61,11 @@
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
     },
     {
-      "bank_product": "Saven Financial GICs",
-      "rate": 4.0,
-      "term_label": "1年",
-      "term_years": 1,
-      "min_investment": "$1,000",
-      "source": "RateHub GIC",
-      "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
-      "link": "https://www.ratehub.ca/gics/best-gic-rates"
-    },
-    {
-      "bank_product": "Achieva Financial GICs",
-      "rate": 3.95,
-      "term_label": "1年",
-      "term_years": 1,
-      "min_investment": "$1,000",
+      "bank_product": "Oaken Financial GICs",
+      "rate": 4.25,
+      "term_label": "2年",
+      "term_years": 2,
+      "min_investment": "$100",
       "source": "RateHub GIC",
       "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
@@ -81,17 +91,17 @@
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
     },
     {
-      "bank_product": "Oaken Financial GICs",
-      "rate": 4.2,
-      "term_label": "2年",
-      "term_years": 2,
-      "min_investment": "$1,000",
+      "bank_product": "MCAN Wealth GICs",
+      "rate": 4.3,
+      "term_label": "3年",
+      "term_years": 3,
+      "min_investment": "$100",
       "source": "RateHub GIC",
       "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
     },
     {
-      "bank_product": "MCAN Wealth GICs",
+      "bank_product": "Oaken Financial GICs",
       "rate": 4.3,
       "term_label": "3年",
       "term_years": 3,
@@ -112,10 +122,10 @@
     },
     {
       "bank_product": "Oaken Financial GICs",
-      "rate": 4.25,
-      "term_label": "3年",
-      "term_years": 3,
-      "min_investment": "$1,000",
+      "rate": 4.35,
+      "term_label": "4年",
+      "term_years": 4,
+      "min_investment": "$100",
       "source": "RateHub GIC",
       "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
@@ -131,17 +141,7 @@
       "link": "https://www.ratehub.ca/gics/best-gic-rates"
     },
     {
-      "bank_product": "MCAN Wealth GICs",
-      "rate": 4.3,
-      "term_label": "4年",
-      "term_years": 4,
-      "min_investment": "$100",
-      "source": "RateHub GIC",
-      "source_url": "https://www.ratehub.ca/gics/best-gic-rates",
-      "link": "https://www.ratehub.ca/gics/best-gic-rates"
-    },
-    {
-      "bank_product": "Oaken Financial GICs",
+      "bank_product": "Achieva Financial GICs",
       "rate": 4.3,
       "term_label": "4年",
       "term_years": 4,
@@ -172,7 +172,7 @@
     },
     {
       "bank_product": "Achieva Financial GICs",
-      "rate": 4.35,
+      "rate": 4.4,
       "term_label": "5年",
       "term_years": 5,
       "min_investment": "$1,000",
