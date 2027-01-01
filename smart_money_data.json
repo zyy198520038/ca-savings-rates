@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 20:44 UTC",
+  "updated_at": "2027-01-01 21:04 UTC",
   "gold": {
-    "state": "ACCUMULATE",
-    "score": 80,
-    "stars": 4,
+    "state": "NEUTRAL",
+    "score": 60,
+    "stars": 3,
     "indicators": [
       {
         "key": "tips",
@@ -17,17 +17,17 @@
       {
         "key": "dxy",
         "name": "美元指数（DXY）",
-        "value": 107.5,
+        "value": 107.4,
         "unit": "",
         "pct": 98.9,
         "direction": "逆风",
-        "chg8": 3.92,
+        "chg8": 3.9,
         "hint": "📌 黄金以美元计价，美元越强外国买家的成本越高，需求受压。尤其当美元持续走强时，金价上行阻力大。\n→ 当前美元偏强，对金价 ⚠️ 有压力"
       },
       {
         "key": "vix",
         "name": "VIX 恐慌指数",
-        "value": 17.8,
+        "value": 17.7,
         "unit": "",
         "pct": 55.6,
         "direction": "中性",
@@ -36,11 +36,11 @@
       {
         "key": "gold_hv",
         "name": "黄金波动率（HV 20W）",
-        "value": 25.6,
+        "value": 23.1,
         "unit": "%",
-        "pct": 77.8,
-        "direction": "逆风",
-        "hint": "📌 波动率高说明金价近期大幅震荡，一次性买入风险较大。\n→ 当前波动率处于历史高位，⚠️ 建议分批小额操作"
+        "pct": 64.4,
+        "direction": "中性",
+        "hint": "📌 波动率衡量价格震荡幅度，偏高时建议分批而非一次性大额。\n→ 当前波动率适中"
       },
       {
         "key": "gold_trend",
@@ -50,18 +50,18 @@
         "unit": "",
         "pct": 20,
         "direction": "顺风",
-        "gold_chg8": -7.7,
-        "dev_pct": 15.4,
-        "ma200": 3109.0,
-        "price_now": 3588.0,
+        "gold_chg8": 2.1,
+        "dev_pct": 15.1,
+        "ma200": 3118.0,
+        "price_now": 3589.0,
         "hint": "📌 200 周均线是长期趋势的「地基」，价格在上方说明大趋势向上，历史上大多数买入机会都在均线上方。\n→ 当前金价在 200 周均线上方，✅ 中期趋势健康"
       },
       {
         "key": "cot",
         "name": "COT 黄金净多头（Managed Money）",
-        "value": 126040,
+        "value": 104473,
         "unit": "手",
-        "pct": 50.3,
+        "pct": 44.1,
         "direction": "中性",
         "hint": "📌 COT 净多头反映机构对黄金的整体多空态度，极高 = 拥挤，极低 = 悲观但有反弹空间。\n→ 当前仓位处于历史中性区间"
       }
@@ -75,9 +75,9 @@
       {
         "key": "btc_hv",
         "name": "BTC 波动率（HV 20W）",
-        "value": 62.8,
+        "value": 52.0,
         "unit": "%",
-        "pct": 97.8,
+        "pct": 81.1,
         "direction": "逆风",
         "hint": "📌 BTC 波动率极高时，单日价格可能涨跌超过 10%，一次性大额买入的风险很大。\n→ 当前波动率偏高，⚠️ 建议缩小单笔规模"
       },
@@ -90,2946 +90,1475 @@
         "pct": 80,
         "direction": "逆风",
         "hint": "📌 BTC 历史上跌破 200 周均线后，通常还有大幅下跌空间（2018、2022 年均如此）。这是最重要的风险信号之一。\n→ 当前 BTC 已跌破 200 周均线，⚠️ 建议大幅降低风险",
-        "price_now": 49203.0
+        "price_now": 48728.0
       },
       {
         "key": "oi",
         "name": "BTC 均线偏离度（距200W均线）",
-        "value": "-28.7",
+        "value": "-29.4",
         "unit": "%",
-        "pct": 2.6,
+        "pct": 1.7,
         "direction": "顺风",
         "hint": "📌 均线偏离度衡量 BTC 当前价格比 200 周长期均线高多少。偏离越低说明价格越接近「历史地板」，历史上这种情况往往是中长期买入的好时机。\n→ 当前偏离度处于历史低位，✅ 价格接近长期均线，超跌风险较小",
-        "price_now": 49203.0,
-        "ma200": 68966.0
+        "price_now": 48728.0,
+        "ma200": 69033.0
       }
     ]
   },
-  "backtest_gold": [
-    {
-      "date": "2023-01-09",
-      "price": 1870.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-01-16",
-      "price": 1922.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-01-23",
-      "price": 1928.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-01-30",
-      "price": 1929.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-02-06",
-      "price": 1877.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-02-13",
-      "price": 1874.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-02-20",
-      "price": 1850.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-02-27",
-      "price": 1817.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-03-06",
-      "price": 1855.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-03-13",
-      "price": 1867.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-03-20",
-      "price": 1974.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-03-27",
-      "price": 1984.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-04-03",
-      "price": 1969.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-04-10",
-      "price": 2026.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-04-17",
-      "price": 2016.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-04-24",
-      "price": 1990.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-01",
-      "price": 1999.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-08",
-      "price": 2025.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-15",
-      "price": 2020.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-05-22",
-      "price": 1982.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-05-29",
-      "price": 1944.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-06-05",
-      "price": 1970.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-06-12",
-      "price": 1977.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-06-19",
-      "price": 1971.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-06-26",
-      "price": 1930.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-07-03",
-      "price": 1929.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-07-10",
-      "price": 1932.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-07-17",
-      "price": 1964.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-07-24",
-      "price": 1967.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-07-31",
-      "price": 1960.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-08-07",
-      "price": 1976.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-08-14",
-      "price": 1947.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-08-21",
-      "price": 1916.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-08-28",
-      "price": 1940.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-09-04",
-      "price": 1967.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-09-11",
-      "price": 1943.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-09-18",
-      "price": 1946.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-09-25",
-      "price": 1946.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-10-02",
-      "price": 1866.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-10-09",
-      "price": 1845.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-10-16",
-      "price": 1942.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-10-23",
-      "price": 1994.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-10-30",
-      "price": 1998.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-11-06",
-      "price": 1999.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-11-13",
-      "price": 1938.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2023-11-20",
-      "price": 1985.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-11-27",
-      "price": 2003.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-12-04",
-      "price": 2090.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-12-11",
-      "price": 2014.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-12-18",
-      "price": 2036.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-12-25",
-      "price": 2069.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-01-01",
-      "price": 2072.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-01-08",
-      "price": 2050.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-01-15",
-      "price": 2052.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-01-22",
-      "price": 2029.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-01-29",
-      "price": 2017.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-02-05",
-      "price": 2054.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-02-12",
-      "price": 2039.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-02-19",
-      "price": 2024.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-02-26",
-      "price": 2049.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-03-04",
-      "price": 2096.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-03-11",
-      "price": 2186.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-03-18",
-      "price": 2162.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-03-25",
-      "price": 2160.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-04-01",
-      "price": 2217.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-04-08",
-      "price": 2345.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-15",
-      "price": 2374.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-22",
-      "price": 2414.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-29",
-      "price": 2347.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-05-06",
-      "price": 2309.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-05-13",
-      "price": 2375.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-05-20",
-      "price": 2417.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-05-27",
-      "price": 2334.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-06-03",
-      "price": 2323.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-06-10",
-      "price": 2325.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-06-17",
-      "price": 2349.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-06-24",
-      "price": 2331.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-01",
-      "price": 2340.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-08",
-      "price": 2398.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-15",
-      "price": 2421.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-22",
-      "price": 2399.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-29",
-      "price": 2381.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-08-05",
-      "price": 2470.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-08-12",
-      "price": 2473.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-08-19",
-      "price": 2538.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-08-26",
-      "price": 2546.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-09-02",
-      "price": 2528.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-09-09",
-      "price": 2525.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-09-16",
-      "price": 2611.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-09-23",
-      "price": 2646.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-09-30",
-      "price": 2668.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-10-07",
-      "price": 2668.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-14",
-      "price": 2676.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-21",
-      "price": 2730.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-28",
-      "price": 2755.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-04",
-      "price": 2749.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-11",
-      "price": 2695.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-18",
-      "price": 2570.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-25",
-      "price": 2712.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-12-02",
-      "price": 2657.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-12-09",
-      "price": 2660.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-12-16",
-      "price": 2676.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-12-23",
-      "price": 2645.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-12-30",
-      "price": 2632.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-01-06",
-      "price": 2655.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-01-13",
-      "price": 2715.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-01-20",
-      "price": 2749.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-01-27",
-      "price": 2779.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-02-03",
-      "price": 2812.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-02-10",
-      "price": 2888.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-02-17",
-      "price": 2901.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-02-24",
-      "price": 2953.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-03-03",
-      "price": 2848.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-03-10",
-      "price": 2914.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-03-17",
-      "price": 3001.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-03-24",
-      "price": 3021.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-03-31",
-      "price": 3086.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-04-07",
-      "price": 3035.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-04-14",
-      "price": 3245.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-04-21",
-      "price": 3328.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-04-28",
-      "price": 3298.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-05-05",
-      "price": 3243.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-05-12",
-      "price": 3344.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-05-19",
-      "price": 3187.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-05-26",
-      "price": 3366.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-06-02",
-      "price": 3289.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-06-09",
-      "price": 3347.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-06-16",
-      "price": 3453.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-06-23",
-      "price": 3386.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-06-30",
-      "price": 3288.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-07-07",
-      "price": 3346.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2025-07-14",
-      "price": 3364.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-07-21",
-      "price": 3358.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-07-28",
-      "price": 3336.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-08-04",
-      "price": 3400.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-08-11",
-      "price": 3491.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-08-18",
-      "price": 3383.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-08-25",
-      "price": 3418.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-09-01",
-      "price": 3516.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-09-08",
-      "price": 3653.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-09-15",
-      "price": 3686.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-09-22",
-      "price": 3706.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-09-29",
-      "price": 3809.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-10-06",
-      "price": 3909.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-13",
-      "price": 4000.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-20",
-      "price": 4213.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-27",
-      "price": 4138.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-11-03",
-      "price": 3996.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-11-10",
-      "price": 4010.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-11-17",
-      "price": 4094.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-11-24",
-      "price": 4080.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-12-01",
-      "price": 4255.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-12-08",
-      "price": 4243.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-12-15",
-      "price": 4328.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-12-22",
-      "price": 4387.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2025-12-29",
-      "price": 4553.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-01-05",
-      "price": 4330.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-01-12",
-      "price": 4501.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-01-19",
-      "price": 4595.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-01-26",
-      "price": 4980.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2026-02-02",
-      "price": 4745.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-02-09",
-      "price": 4980.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-02-16",
-      "price": 5046.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-02-23",
-      "price": 5081.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2026-03-02",
-      "price": 5248.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2026-03-09",
-      "price": 5159.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-03-16",
-      "price": 5062.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-03-23",
-      "price": 4575.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-03-30",
-      "price": 4492.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-04-06",
-      "price": 4680.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-04-13",
-      "price": 4787.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-04-20",
-      "price": 4880.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-04-27",
-      "price": 4741.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-05-04",
-      "price": 4644.0,
-      "signal": "ACCUMULATE",
-      "stars": 5,
-      "score": 100
-    },
-    {
-      "date": "2026-05-11",
-      "price": 4731.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-05-18",
-      "price": 4562.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-05-25",
-      "price": 4523.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-06-01",
-      "price": 4593.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-06-08",
-      "price": 4365.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-15",
-      "price": 4239.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-22",
-      "price": 4173.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-29",
-      "price": 4096.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-07-06",
-      "price": 4187.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-07-13",
-      "price": 4114.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-07-20",
-      "price": 4019.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-07-27",
-      "price": 4071.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-08-03",
-      "price": 4107.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-08-10",
-      "price": 4400.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-08-17",
-      "price": 4437.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-08-24",
-      "price": 4681.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-08-31",
-      "price": 4530.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-09-07",
-      "price": 4477.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-09-14",
-      "price": 4409.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-09-21",
-      "price": 4425.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-09-28",
-      "price": 4321.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-10-05",
-      "price": 4162.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-12",
-      "price": 4216.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-19",
-      "price": 4181.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-26",
-      "price": 4008.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-02",
-      "price": 3899.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-09",
-      "price": 4075.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-16",
-      "price": 3886.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-23",
-      "price": 3515.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-11-30",
-      "price": 3640.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-12-07",
-      "price": 3783.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-12-14",
-      "price": 3744.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-12-21",
-      "price": 3678.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-12-28",
-      "price": 3647.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-12-31",
-      "price": 3647.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    }
-  ],
+  "backtest_gold": [],
   "backtest_btc": [
     {
-      "date": "2023-01-09",
-      "price": 17091.0,
+      "date": "2023-01-15",
+      "price": 20976.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-01-16",
-      "price": 20881.0,
+      "date": "2023-01-22",
+      "price": 22778.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-01-23",
-      "price": 22720.0,
+      "date": "2023-01-29",
+      "price": 23031.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-01-30",
-      "price": 23775.0,
+      "date": "2023-02-05",
+      "price": 23332.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-02-06",
-      "price": 22956.0,
+      "date": "2023-02-12",
+      "price": 21871.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-02-13",
-      "price": 21788.0,
+      "date": "2023-02-19",
+      "price": 24641.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-02-20",
-      "price": 24328.0,
+      "date": "2023-02-26",
+      "price": 23175.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-02-27",
-      "price": 23561.0,
+      "date": "2023-03-05",
+      "price": 22353.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-03-06",
-      "price": 22436.0,
+      "date": "2023-03-12",
+      "price": 20632.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-03-13",
-      "price": 22164.0,
+      "date": "2023-03-19",
+      "price": 26966.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-03-26",
+      "price": 27495.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-04-02",
+      "price": 28411.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-04-09",
+      "price": 27948.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-04-16",
+      "price": 30318.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-04-23",
+      "price": 27818.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-04-30",
+      "price": 29248.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-05-07",
+      "price": 28905.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-05-14",
+      "price": 26784.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-05-21",
+      "price": 27130.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-05-28",
+      "price": 26868.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-06-04",
+      "price": 27075.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2023-06-11",
+      "price": 25851.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-03-20",
-      "price": 28039.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-03-27",
-      "price": 27994.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-04-03",
-      "price": 28199.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-04-10",
-      "price": 28333.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-04-17",
-      "price": 30315.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-04-24",
-      "price": 27591.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-01",
-      "price": 29269.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-08",
-      "price": 28455.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-15",
-      "price": 26931.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-22",
-      "price": 26754.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-05-29",
-      "price": 28086.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-06-05",
-      "price": 27119.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-06-12",
-      "price": 25940.0,
+      "date": "2023-06-18",
+      "price": 26511.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-06-19",
-      "price": 26336.0,
-      "signal": "ACCUMULATE",
-      "stars": 5,
-      "score": 100
-    },
-    {
-      "date": "2023-06-26",
-      "price": 30480.0,
+      "date": "2023-06-25",
+      "price": 30549.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-07-03",
-      "price": 30621.0,
+      "date": "2023-07-02",
+      "price": 30590.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-07-10",
-      "price": 30171.0,
+      "date": "2023-07-09",
+      "price": 30293.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-07-17",
-      "price": 30249.0,
+      "date": "2023-07-16",
+      "price": 30296.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-07-24",
-      "price": 30085.0,
+      "date": "2023-07-23",
+      "price": 29772.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-07-31",
-      "price": 29275.0,
+      "date": "2023-07-30",
+      "price": 29357.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-08-07",
+      "date": "2023-08-06",
       "price": 29042.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-08-14",
-      "price": 29283.0,
+      "date": "2023-08-13",
+      "price": 29416.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-08-21",
-      "price": 26190.0,
+      "date": "2023-08-20",
+      "price": 26096.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-08-28",
-      "price": 26090.0,
+      "date": "2023-08-27",
+      "price": 26008.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-09-04",
-      "price": 25970.0,
+      "date": "2023-09-03",
+      "price": 25869.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-09-11",
-      "price": 25832.0,
+      "date": "2023-09-10",
+      "price": 25896.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-09-18",
-      "price": 26534.0,
+      "date": "2023-09-17",
+      "price": 26568.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-09-25",
-      "price": 26257.0,
+      "date": "2023-09-24",
+      "price": 26579.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-10-02",
-      "price": 27984.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2023-10-09",
-      "price": 27935.0,
+      "date": "2023-10-01",
+      "price": 26968.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-10-16",
-      "price": 27160.0,
+      "date": "2023-10-08",
+      "price": 27969.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2023-10-23",
-      "price": 29994.0,
+      "date": "2023-10-15",
+      "price": 26862.0,
+      "signal": "ACCUMULATE",
+      "stars": 5,
+      "score": 100
+    },
+    {
+      "date": "2023-10-22",
+      "price": 29918.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-10-30",
-      "price": 34538.0,
+      "date": "2023-10-29",
+      "price": 34090.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-11-06",
-      "price": 35049.0,
+      "date": "2023-11-05",
+      "price": 35082.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-11-13",
-      "price": 37055.0,
+      "date": "2023-11-12",
+      "price": 37138.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-11-20",
-      "price": 37387.0,
+      "date": "2023-11-19",
+      "price": 36586.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-11-27",
-      "price": 37479.0,
+      "date": "2023-11-26",
+      "price": 37797.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-12-04",
-      "price": 39978.0,
+      "date": "2023-12-03",
+      "price": 39476.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2023-12-11",
-      "price": 43780.0,
+      "date": "2023-12-10",
+      "price": 43726.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2023-12-18",
-      "price": 41365.0,
+      "date": "2023-12-17",
+      "price": 42240.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2023-12-25",
-      "price": 43016.0,
+      "date": "2023-12-24",
+      "price": 43740.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-01-01",
-      "price": 42265.0,
+      "date": "2023-12-31",
+      "price": 42157.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-01-08",
-      "price": 43943.0,
+      "date": "2024-01-07",
+      "price": 43989.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-01-15",
-      "price": 41796.0,
+      "date": "2024-01-14",
+      "price": 42842.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-01-21",
+      "price": 41666.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2024-01-22",
-      "price": 41546.0,
+      "date": "2024-01-28",
+      "price": 42120.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2024-01-29",
-      "price": 42036.0,
+      "date": "2024-02-04",
+      "price": 42992.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-02-11",
+      "price": 47771.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-02-18",
+      "price": 51663.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-02-25",
+      "price": 51571.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-03-03",
+      "price": 62030.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-03-10",
+      "price": 68499.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-03-17",
+      "price": 65315.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-03-24",
+      "price": 64062.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-03-31",
+      "price": 69645.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-04-07",
+      "price": 68896.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-04-14",
+      "price": 63821.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-04-21",
+      "price": 64994.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-04-28",
+      "price": 63419.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-05-05",
+      "price": 63891.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-05-12",
+      "price": 60794.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-05-19",
+      "price": 66941.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-05-26",
+      "price": 69266.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-06-02",
+      "price": 67707.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-06-09",
+      "price": 69306.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-06-16",
+      "price": 66191.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-06-23",
+      "price": 64253.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-06-30",
+      "price": 60887.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-07-07",
+      "price": 58304.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-07-14",
+      "price": 59232.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-07-21",
+      "price": 67164.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-07-28",
+      "price": 67813.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-08-04",
+      "price": 60680.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-08-11",
+      "price": 60946.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-08-18",
+      "price": 59479.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-08-25",
+      "price": 64179.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-09-01",
+      "price": 58970.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-09-08",
+      "price": 54140.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2024-02-05",
-      "price": 42584.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2024-02-12",
-      "price": 48294.0,
+      "date": "2024-09-15",
+      "price": 60005.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-02-19",
-      "price": 52123.0,
+      "date": "2024-09-22",
+      "price": 63395.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-02-26",
-      "price": 51733.0,
+      "date": "2024-09-29",
+      "price": 65888.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2024-03-04",
-      "price": 63167.0,
+      "date": "2024-10-06",
+      "price": 62090.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-10-13",
+      "price": 63193.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-10-20",
+      "price": 68363.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-10-27",
+      "price": 67015.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-11-03",
+      "price": 69289.0,
+      "signal": "NEUTRAL",
+      "stars": 3,
+      "score": 60
+    },
+    {
+      "date": "2024-11-10",
+      "price": 76779.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-03-11",
-      "price": 69020.0,
+      "date": "2024-11-17",
+      "price": 90558.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-03-18",
-      "price": 68391.0,
+      "date": "2024-11-24",
+      "price": 97777.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-03-25",
-      "price": 67234.0,
+      "date": "2024-12-01",
+      "price": 96449.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-04-01",
-      "price": 71334.0,
+      "date": "2024-12-08",
+      "price": 99923.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-04-08",
-      "price": 69363.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-15",
-      "price": 65739.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-22",
-      "price": 64927.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-04-29",
-      "price": 63113.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-05-06",
-      "price": 64031.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-05-13",
-      "price": 61448.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-05-20",
-      "price": 66278.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-05-27",
-      "price": 68518.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-06-03",
-      "price": 67752.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-06-10",
-      "price": 69648.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-06-17",
-      "price": 66639.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-06-24",
-      "price": 63181.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-01",
-      "price": 62678.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-08",
-      "price": 55849.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-15",
-      "price": 60788.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-07-22",
-      "price": 68155.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-07-29",
-      "price": 68256.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-08-05",
-      "price": 58117.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-08-12",
-      "price": 58719.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-08-19",
-      "price": 58484.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-08-26",
-      "price": 64334.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-09-02",
-      "price": 57325.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-09-09",
-      "price": 54842.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-09-16",
-      "price": 59183.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-09-23",
-      "price": 63649.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-09-30",
-      "price": 65635.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-07",
-      "price": 62819.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-14",
-      "price": 62851.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-21",
-      "price": 69002.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-10-28",
-      "price": 67929.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-04",
-      "price": 68741.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2024-11-11",
-      "price": 80474.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-11-18",
-      "price": 89846.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-11-25",
-      "price": 98014.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-12-02",
-      "price": 97280.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2024-12-09",
-      "price": 101236.0,
+      "date": "2024-12-15",
+      "price": 101373.0,
       "signal": "DE_RISK",
       "stars": 1,
       "score": 20
     },
     {
-      "date": "2024-12-16",
-      "price": 104299.0,
+      "date": "2024-12-22",
+      "price": 97225.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2024-12-29",
+      "price": 95164.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-01-05",
+      "price": 98236.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-01-12",
+      "price": 94567.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-01-19",
+      "price": 104408.0,
       "signal": "DE_RISK",
       "stars": 1,
       "score": 20
     },
     {
-      "date": "2024-12-23",
-      "price": 95105.0,
+      "date": "2025-01-26",
+      "price": 104715.0,
+      "signal": "DE_RISK",
+      "stars": 1,
+      "score": 20
+    },
+    {
+      "date": "2025-02-02",
+      "price": 100656.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2024-12-30",
-      "price": 93530.0,
+      "date": "2025-02-09",
+      "price": 96482.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-01-06",
-      "price": 98315.0,
+      "date": "2025-02-16",
+      "price": 97580.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-01-13",
-      "price": 94488.0,
+      "date": "2025-02-23",
+      "price": 96578.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-01-20",
-      "price": 101090.0,
+      "date": "2025-03-02",
+      "price": 86032.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-01-27",
-      "price": 102682.0,
+      "date": "2025-03-09",
+      "price": 86155.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-02-03",
-      "price": 97689.0,
+      "date": "2025-03-16",
+      "price": 84343.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-02-10",
-      "price": 96500.0,
+      "date": "2025-03-23",
+      "price": 83832.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-02-17",
-      "price": 96175.0,
+      "date": "2025-03-30",
+      "price": 82598.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-02-24",
-      "price": 96274.0,
+      "date": "2025-04-06",
+      "price": 83505.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-03-03",
-      "price": 94248.0,
+      "date": "2025-04-13",
+      "price": 85287.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-03-10",
-      "price": 80601.0,
+      "date": "2025-04-20",
+      "price": 85063.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-03-17",
-      "price": 82580.0,
+      "date": "2025-04-27",
+      "price": 94647.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-03-24",
-      "price": 86054.0,
+      "date": "2025-05-04",
+      "price": 95892.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-03-31",
-      "price": 82335.0,
+      "date": "2025-05-11",
+      "price": 104696.0,
       "signal": "DE_RISK",
       "stars": 2,
       "score": 40
     },
     {
-      "date": "2025-04-07",
-      "price": 78214.0,
+      "date": "2025-05-18",
+      "price": 103191.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-05-25",
+      "price": 107791.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-06-01",
+      "price": 104638.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-06-08",
+      "price": 105616.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-06-15",
+      "price": 105472.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-06-22",
+      "price": 102257.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-06-29",
+      "price": 107328.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-07-06",
+      "price": 108231.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-07-13",
+      "price": 117435.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-07-20",
+      "price": 117940.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-07-27",
+      "price": 117947.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-08-03",
+      "price": 112527.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-08-10",
+      "price": 116500.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-08-17",
+      "price": 117491.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-08-24",
+      "price": 115374.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-08-31",
+      "price": 108808.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-09-07",
+      "price": 110225.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-09-14",
+      "price": 115951.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-09-21",
+      "price": 115722.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-09-28",
+      "price": 109682.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-10-05",
+      "price": 122425.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-10-12",
+      "price": 110808.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-10-19",
+      "price": 107198.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-10-26",
+      "price": 111642.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-11-02",
+      "price": 110064.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-11-09",
+      "price": 102282.0,
+      "signal": "DE_RISK",
+      "stars": 2,
+      "score": 40
+    },
+    {
+      "date": "2025-11-16",
+      "price": 95549.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-04-14",
-      "price": 83685.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-04-21",
-      "price": 85174.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-04-28",
-      "price": 93755.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-05-05",
-      "price": 94316.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-05-12",
-      "price": 104106.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-05-19",
-      "price": 106446.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-05-26",
-      "price": 109035.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-06-02",
-      "price": 105652.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-06-09",
-      "price": 105794.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-06-16",
-      "price": 105552.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-06-23",
-      "price": 100987.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-06-30",
-      "price": 108386.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-07-07",
-      "price": 109232.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-07-14",
-      "price": 119116.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-07-21",
-      "price": 117301.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-07-28",
-      "price": 119448.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-08-04",
-      "price": 114218.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-08-11",
-      "price": 119307.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-08-18",
-      "price": 117453.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-08-25",
-      "price": 113458.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-09-01",
-      "price": 108237.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-09-08",
-      "price": 111168.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-09-15",
-      "price": 115408.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-09-22",
-      "price": 115306.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-09-29",
-      "price": 112123.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-06",
-      "price": 123513.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-13",
-      "price": 115170.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-20",
-      "price": 108667.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-10-27",
-      "price": 114472.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-11-03",
-      "price": 110640.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-11-10",
-      "price": 104720.0,
-      "signal": "DE_RISK",
-      "stars": 2,
-      "score": 40
-    },
-    {
-      "date": "2025-11-17",
-      "price": 94177.0,
+      "date": "2025-11-23",
+      "price": 84648.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-11-24",
-      "price": 86805.0,
+      "date": "2025-11-30",
+      "price": 90852.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-12-01",
-      "price": 90394.0,
+      "date": "2025-12-07",
+      "price": 89272.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-12-08",
-      "price": 90406.0,
+      "date": "2025-12-14",
+      "price": 90299.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-12-15",
-      "price": 88175.0,
+      "date": "2025-12-21",
+      "price": 88344.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-12-22",
-      "price": 88622.0,
+      "date": "2025-12-28",
+      "price": 87802.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2025-12-29",
-      "price": 87836.0,
+      "date": "2026-01-04",
+      "price": 90603.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2026-01-05",
-      "price": 91413.0,
+      "date": "2026-01-11",
+      "price": 90387.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2026-01-12",
-      "price": 90827.0,
+      "date": "2026-01-18",
+      "price": 95100.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2026-01-19",
-      "price": 93634.0,
+      "date": "2026-01-25",
+      "price": 89111.0,
       "signal": "NEUTRAL",
       "stars": 3,
       "score": 60
     },
     {
-      "date": "2026-01-26",
-      "price": 86572.0,
-      "signal": "NEUTRAL",
-      "stars": 3,
-      "score": 60
-    },
-    {
-      "date": "2026-02-02",
-      "price": 76974.0,
+      "date": "2026-02-01",
+      "price": 78621.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-02-09",
-      "price": 70265.0,
+      "date": "2026-02-08",
+      "price": 69282.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-02-16",
-      "price": 68788.0,
+      "date": "2026-02-15",
+      "price": 69768.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-02-23",
-      "price": 67659.0,
+      "date": "2026-02-22",
+      "price": 68004.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-03-02",
-      "price": 65738.0,
+      "date": "2026-03-01",
+      "price": 66996.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-03-09",
-      "price": 65970.0,
+      "date": "2026-03-08",
+      "price": 67273.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-03-16",
-      "price": 72790.0,
+      "date": "2026-03-15",
+      "price": 71215.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-03-23",
-      "price": 67845.0,
+      "date": "2026-03-22",
+      "price": 68712.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-03-30",
-      "price": 65955.0,
+      "date": "2026-03-29",
+      "price": 66320.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-04-06",
-      "price": 68982.0,
+      "date": "2026-04-05",
+      "price": 67291.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-04-13",
-      "price": 70753.0,
+      "date": "2026-04-12",
+      "price": 73054.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-04-20",
-      "price": 73856.0,
+      "date": "2026-04-19",
+      "price": 75726.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-04-27",
-      "price": 78658.0,
+      "date": "2026-04-26",
+      "price": 77612.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-05-04",
-      "price": 78538.0,
+      "date": "2026-05-03",
+      "price": 78657.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-05-11",
-      "price": 82139.0,
+      "date": "2026-05-10",
+      "price": 80664.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-05-18",
-      "price": 77429.0,
+      "date": "2026-05-17",
+      "price": 78131.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-05-25",
-      "price": 76981.0,
+      "date": "2026-05-24",
+      "price": 76673.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-06-01",
-      "price": 73580.0,
+      "date": "2026-05-31",
+      "price": 73755.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-06-08",
-      "price": 63240.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-15",
-      "price": 65710.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-22",
-      "price": 63238.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-06-29",
-      "price": 59532.0,
+      "date": "2026-06-07",
+      "price": 60867.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-07-06",
-      "price": 63548.0,
+      "date": "2026-06-14",
+      "price": 64421.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-07-13",
-      "price": 63758.0,
+      "date": "2026-06-21",
+      "price": 64240.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-07-20",
-      "price": 64691.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-07-27",
-      "price": 65340.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-08-03",
-      "price": 63482.0,
+      "date": "2026-06-28",
+      "price": 59940.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-08-10",
-      "price": 64845.0,
+      "date": "2026-07-05",
+      "price": 63088.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-08-17",
-      "price": 62819.0,
+      "date": "2026-07-12",
+      "price": 63802.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-07-19",
+      "price": 64797.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-07-26",
+      "price": 64312.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-08-02",
+      "price": 62763.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-08-24",
-      "price": 77755.0,
+      "date": "2026-08-09",
+      "price": 64905.0,
       "signal": "ACCUMULATE",
       "stars": 4,
       "score": 80
     },
     {
-      "date": "2026-08-31",
-      "price": 77668.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-09-07",
-      "price": 80350.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-09-14",
-      "price": 76838.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-09-21",
-      "price": 81143.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-09-28",
-      "price": 84458.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-05",
-      "price": 86480.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-12",
-      "price": 83679.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-19",
-      "price": 82018.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-10-26",
-      "price": 80024.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-02",
-      "price": 78248.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-09",
-      "price": 74585.0,
-      "signal": "ACCUMULATE",
-      "stars": 4,
-      "score": 80
-    },
-    {
-      "date": "2026-11-16",
-      "price": 65305.0,
+      "date": "2026-08-16",
+      "price": 63024.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-11-23",
-      "price": 61162.0,
+      "date": "2026-08-23",
+      "price": 77083.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-08-30",
+      "price": 78246.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-09-06",
+      "price": 79824.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-09-13",
+      "price": 77270.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-09-20",
+      "price": 81234.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-09-27",
+      "price": 84406.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-10-04",
+      "price": 84764.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-10-11",
+      "price": 82912.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-10-18",
+      "price": 81382.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-10-25",
+      "price": 80791.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-11-01",
+      "price": 77435.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-11-08",
+      "price": 75748.0,
+      "signal": "ACCUMULATE",
+      "stars": 4,
+      "score": 80
+    },
+    {
+      "date": "2026-11-15",
+      "price": 64128.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-11-30",
-      "price": 59959.0,
+      "date": "2026-11-22",
+      "price": 60094.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-12-07",
-      "price": 46409.0,
+      "date": "2026-11-29",
+      "price": 59321.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-12-14",
-      "price": 47586.0,
+      "date": "2026-12-06",
+      "price": 43018.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-12-21",
-      "price": 46406.0,
+      "date": "2026-12-13",
+      "price": 47602.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-12-28",
-      "price": 49237.0,
+      "date": "2026-12-20",
+      "price": 47047.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
     },
     {
-      "date": "2026-12-31",
-      "price": 49237.0,
+      "date": "2026-12-27",
+      "price": 49298.0,
+      "signal": "ACCUMULATE",
+      "stars": 5,
+      "score": 100
+    },
+    {
+      "date": "2027-01-01",
+      "price": 49323.0,
       "signal": "ACCUMULATE",
       "stars": 5,
       "score": 100
@@ -3037,10 +1566,10 @@
   ],
   "accuracy": {
     "gold": {
-      "accumulate_win_rate": 0.53,
-      "derisk_win_rate": 0.44,
-      "n_accumulate": 64,
-      "n_derisk": 9,
+      "accumulate_win_rate": null,
+      "derisk_win_rate": null,
+      "n_accumulate": 0,
+      "n_derisk": 0,
       "note": "信号后 4 周价格方向准确率（仅供参考，过往不代表未来）",
       "stars": {
         "1": {
@@ -3052,85 +1581,85 @@
           "n26": 0
         },
         "2": {
-          "win4": 0.56,
-          "win26": 0.67,
-          "avg4": -2.7,
-          "avg26": 6.1,
-          "n4": 9,
-          "n26": 9
+          "win4": null,
+          "win26": null,
+          "avg4": null,
+          "avg26": null,
+          "n4": 0,
+          "n26": 0
         },
         "3": {
-          "win4": 0.64,
-          "win26": 0.83,
-          "avg4": 2.2,
-          "avg26": 13.7,
-          "n4": 131,
-          "n26": 123
+          "win4": null,
+          "win26": null,
+          "avg4": null,
+          "avg26": null,
+          "n4": 0,
+          "n26": 0
         },
         "4": {
-          "win4": 0.54,
-          "win26": 0.76,
-          "avg4": 0.4,
-          "avg26": 10.1,
-          "n4": 63,
-          "n26": 49
+          "win4": null,
+          "win26": null,
+          "avg4": null,
+          "avg26": null,
+          "n4": 0,
+          "n26": 0
         },
         "5": {
-          "win4": 0.0,
-          "win26": 0.0,
-          "avg4": -1.1,
-          "avg26": -16.0,
-          "n4": 1,
-          "n26": 1
+          "win4": null,
+          "win26": null,
+          "avg4": null,
+          "avg26": null,
+          "n4": 0,
+          "n26": 0
         }
       }
     },
     "btc": {
-      "accumulate_win_rate": 0.59,
-      "derisk_win_rate": 0.57,
-      "n_accumulate": 96,
-      "n_derisk": 69,
+      "accumulate_win_rate": 0.6,
+      "derisk_win_rate": 0.54,
+      "n_accumulate": 95,
+      "n_derisk": 70,
       "note": "信号后 4 周价格方向准确率（仅供参考，过往不代表未来）",
       "stars": {
         "1": {
           "win4": 0.0,
           "win26": 1.0,
-          "avg4": -6.1,
-          "avg26": 2.9,
-          "n4": 2,
-          "n26": 2
+          "avg4": -7.0,
+          "avg26": 9.9,
+          "n4": 3,
+          "n26": 3
         },
         "2": {
-          "win4": 0.45,
-          "win26": 0.51,
-          "avg4": -0.7,
-          "avg26": 0.5,
+          "win4": 0.48,
+          "win26": 0.49,
+          "avg4": -0.0,
+          "avg26": 1.0,
           "n4": 67,
           "n26": 67
         },
         "3": {
-          "win4": 0.64,
+          "win4": 0.69,
           "win26": 0.72,
-          "avg4": 6.6,
-          "avg26": 24.5,
+          "avg4": 6.8,
+          "avg26": 23.6,
           "n4": 39,
           "n26": 39
         },
         "4": {
           "win4": 0.51,
-          "win26": 0.7,
-          "avg4": 1.2,
-          "avg26": 27.7,
-          "n4": 70,
-          "n26": 53
+          "win26": 0.71,
+          "avg4": 0.1,
+          "avg26": 25.3,
+          "n4": 67,
+          "n26": 51
         },
         "5": {
-          "win4": 0.81,
-          "win26": 0.95,
-          "avg4": 9.4,
-          "avg26": 71.9,
-          "n4": 26,
-          "n26": 21
+          "win4": 0.82,
+          "win26": 0.91,
+          "avg4": 9.1,
+          "avg26": 69.6,
+          "n4": 28,
+          "n26": 22
         }
       }
     }
